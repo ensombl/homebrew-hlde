@@ -1,6 +1,6 @@
 cask "hlde" do
-  version "0.2.5"
-  sha256 "b98020d1a2852de02949831dbb2c206d0a7a0c37defcfc66c75163fb21550038"
+  version "0.3.0"
+  sha256 "f4dff492f79ed8702702112c580fbfbb65bac1f576e71842d2c805de52e79f34"
 
   url "https://downloads.hlde.io/releases/#{version}/hlde-macos-universal.dmg"
   name "HLDE"
